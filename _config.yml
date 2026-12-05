@@ -112,7 +112,6 @@ sitemap:
   tags: false
   categories: false
 
-all_minifier: false
 image_minifier:
   enable: true
   interlaced: false

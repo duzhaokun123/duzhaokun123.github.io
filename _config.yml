@@ -112,12 +112,6 @@ sitemap:
   tags: false
   categories: false
 
-image_minifier:
-  enable: true
-  interlaced: false
-  multipass: false
-  optimizationLevel: 7
-
 # RSS Feed
 feed:
   enable: true

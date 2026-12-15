@@ -1,2 +1,5 @@
+packages:
+  - "themes/redefine"
+
 blockExoticSubdeps: false
 dangerouslyAllowAllBuilds: true

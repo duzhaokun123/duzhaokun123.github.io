@@ -86,8 +86,7 @@ footer:
   icon: ""
 
 cdn:
-  enable: true
-  provider: jsdelivr
+  enable: false
 
 articles:
   copyright:

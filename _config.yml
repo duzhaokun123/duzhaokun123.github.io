@@ -87,6 +87,8 @@ include:
   - "_css/**/*"
 exclude:
 ignore:
+  - "**/themes/*/node_modules/**"
+  - "**/themes/*/*/node_modules/**"
 
 # Extensions
 ## Plugins: https://hexo.io/plugins/
